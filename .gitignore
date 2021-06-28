@@ -1,2 +1,4 @@
 _site 
 .jekyll-cache
+config.bat
+node_modules
